@@ -50,7 +50,7 @@ DLL также работает под именами `wtsapi32.dll` и `version
 SHA-256 `client-drop-in/0.14.0/dwmapi.dll`:
 
 ```
-884f36d50d9f892b3f50aeac372661882196063483d03a0706777291e8432eb6
+84aafdb02938a212ef64c2d9c8781bd2010b1b7f908eab6441983cb5af10c57d
 ```
 
 ## Структура репозитория
